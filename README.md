@@ -1,4 +1,4 @@
-# Customer Conversion & Experimentation Analytics
+# Customer Conversion Analytics & A/B Testing
 
 ### A/B Testing | Statistical Analysis | Business Growth Intelligence
 
